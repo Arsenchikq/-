@@ -1,0 +1,32 @@
+#hover-text {
+    display: inline-block;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.blue {
+    width: 200px;
+    padding: 20px;
+    background-color: lightblue;
+    cursor: pointer;
+}
+
+.red {
+    width: 200px;
+    padding: 20px;
+    background-color: tomato;
+    cursor: pointer;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    margin: 5px;
+}
+
+#task-list {
+    background: #f0f0f0;
+    padding: 10px;
+    cursor: pointer;
+}

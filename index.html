@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Практика</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>I. Простые задания</h2>
+    <button id="btn1">Задание 4: Кнопка</button>
+    <div id="hover-text">Задание 5: Наведи на меня!</div>
+
+    <hr>
+
+    <h2>II. Средние задания</h2>
+    <button id="counter-btn">Увеличить счетчик (Задание 6)</button>
+    <p id="counter-text">0</p>
+
+    <input type="text" id="input-task7" placeholder="Задание 7: Печатай тут">
+    <p id="output-task7"></p>
+
+    <button id="alert-param-btn">Задание 8: Кнопка с параметром</button>
+
+    <div id="color-box" class="blue">Задание 9: Кликни, чтобы сменить цвет</div>
+
+    <div class="task-10">
+        <input type="number" id="num1" placeholder="Число 1">
+        <input type="number" id="num2" placeholder="Число 2">
+        <button id="sum-btn">Суммировать (Задание 10)</button>
+        <p id="sum-result"></p>
+    </div>
+
+    <hr>
+
+    <h2>III. Сложные задания</h2>
+    <div id="box-container">
+        <button onclick="createBox('red')">Красный блок</button>
+        <button onclick="createBox('green')">Зеленый блок</button>
+        <button onclick="createBox('blue')">Синий блок</button>
+        <div id="boxes"></div>
+    </div>
+
+    <ul id="task-list">
+        <li>Элемент 1</li>
+        <li>Элемент 2</li>
+        <li>Элемент 3</li>
+        <li>Элемент 4</li>
+        <li>Элемент 5</li>
+    </ul>
+
+    <div class="task-13">
+        <p id="timer-display">0</p>
+        <button id="start-timer">Старт</button>
+        <button id="stop-timer">Стоп</button>
+    </div>
+
+    <div class="task-14">
+        <input type="text" id="email-input" placeholder="Введите email">
+        <button id="send-email">Отправить</button>
+    </div>
+
+    <div class="task-15">
+        <h3>Угадай число (1-10)</h3>
+        <input type="number" id="guess-input">
+        <button id="guess-btn">Проверить</button>
+        <p id="guess-hint"></p>
+        <p>Попыток: <span id="attempts-count">0</span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
